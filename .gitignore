@@ -1,0 +1,5 @@
+# Archivos de Visual Studio y carpetas de compilación
+[Bb]in/
+[Oo]bj/
+*.user
+.vs/
